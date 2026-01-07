@@ -1,0 +1,13 @@
+package com.example.barberiacitas.model
+
+enum class UserRole {
+    ADMIN,
+    PROVIDER,
+    CLIENT
+}
+
+data class User(
+    val username: String,
+    val password: String,
+    val role: UserRole
+)
